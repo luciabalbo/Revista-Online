@@ -167,9 +167,10 @@ export default function ComunidadPage() {
 
       <main className="max-w-6xl mx-auto px-6 pb-40">
         
-        {/* SECCIÓN INTRODUCCIÓN CON EFECTO PAPEL */}
+
+        {/* SECCIÓN INTRODUCCIÓN */}
         <section className="grid grid-cols-1 lg:grid-cols-12 gap-12 mb-32 items-center">
-            <div className="lg:col-span-7 bg-white p-10 md:p-16 border border-black/10 shadow-sm relative">
+            <div className="lg:col-span-12 bg-white p-10 md:p-16 border border-black/10 shadow-sm relative">
                 <div className="absolute top-0 left-0 w-full h-2 bg-[url('https://www.transparenttextures.com/patterns/asfalt-dark.png')] opacity-10"></div>
                 
                 <div className="font-montserrat text-xl md:text-2xl leading-[1.8] text-gray-900 space-y-8 text-justify">
@@ -181,19 +182,8 @@ export default function ComunidadPage() {
                     </p>
                 </div>
             </div>
-
-            {/* CAJA DEL LIBRO */}
-            <motion.div 
-                whileHover={{ rotate: 0 }}
-                className="lg:col-span-5 bg-black text-white p-10 rotate-3 border-2 border-dashed border-[#FB9160] relative group"
-            >
-                <span className="absolute -top-4 -right-4 bg-[#FB9160] text-black font-mono text-xs font-bold px-4 py-2 rounded-full group-hover:scale-110 transition-transform">¡REGALO!</span>
-                <h3 className="font-sansita text-3xl mb-6">¿Sabías que...?</h3>
-                <p className="font-montserrat text-lg leading-relaxed opacity-90">
-                    con un año de suscripción te regalamos un libro para leer juntas en el verano. Mandanos un mail solicitándolo y coordinamos el envío.
-                </p>
-            </motion.div>
         </section>
+
 
         {/* GRILLA DE PLANES (3 COLUMNAS ARRIBA + BANNER ABAJO) */}
         <section className="mb-40 max-w-5xl mx-auto">

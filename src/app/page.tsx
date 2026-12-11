@@ -381,64 +381,49 @@ export default function Home() {
         </div>
       </section>
 
-      {/* --- SECCIÓN DIVISORA  ---*/}
-      <section className="relative w-full py-8 md:py-12 bg-[#f8f7f2] overflow-hidden border-y border-negro/5 m-0">
-        <div className="max-w-6xl mx-auto px-6 relative z-10">
-          <div className="flex flex-col md:flex-row items-center justify-between gap-4 md:gap-20">
-            
-            {/* IZQUIERDA */}
-            <motion.div 
-              whileHover={{ rotate: -2, scale: 1.05 }}
-              className="relative shrink-0"
+
+
+      {/* --- SECCIÓN DIVISORA --- */}
+      <section className="relative w-full py-12 md:py-16 bg-[#f8f7f2] overflow-hidden border-y border-negro/5 m-0">
+
+        <div className="max-w-[80%] mx-auto relative min-h-[250px] md:min-h-[300px] flex items-center justify-center text-left">
+
+          {/* IMAGEN */}
+          <div className="absolute right-[-5%] top-1/2 -translate-y-1/2 w-[38%] h-full flex items-center justify-start pointer-events-none">
+            <img
+              src="/banner_librito.png"
+              alt=""
+              aria-hidden="true"
+              className="w-full h-full object-contain object-left scale-100"
+            />
+          </div>
+
+          {/* CONTENIDO - IZQUIERDA */}
+          <div className="relative z-10 w-[68%] py-8 right-[5%]">
+
+            <h2 className="font-sansita font-bold text-4xl md:text-4xl lg:text-[2.8rem] text-negro leading-[1.15] max-w-2xl">
+              Ayudanos y sé parte <br></br>de nuestra{" "}
+              <span className="text-bordo">comunidad.</span>
+            </h2>
+
+            {/* BOTÓN */}
+            <Link
+              href="/comunidad"
               onMouseEnter={() => setIsHovered(true)}
               onMouseLeave={() => setIsHovered(false)}
+              className="group inline-flex items-center gap-3 mt-7 bg-negro text-blanco px-7 py-3.5 font-bold uppercase text-[10px] tracking-[0.2em] transition-all shadow-[4px_4px_0px_#A52502] hover:shadow-none hover:translate-x-[4px] hover:translate-y-[4px]"
             >
-              <div className="absolute inset-0 bg-naranja/5 rounded-full blur-2xl"></div>
-              <Link href="/apoyanos" className="relative block">
-                <img 
-                  src="/banner_librito.png" 
-                  alt="Sumate" 
-                  className="w-24 md:w-52 h-auto drop-shadow-[6px_6px_0px_rgba(0,0,0,0.03)]"
-                />
-                {/* Sticker más chiquito */}
-                <div className="absolute -top-1 -right-1 bg-bordo text-blanco px-1.5 py-0.5 font-mono text-[5px] md:text-[8px] font-black rotate-12 border border-negro shadow-[2px_2px_0px_#000]">
-                  ¡NUEVO LIBRO!
-                </div>
-              </Link>
-            </motion.div>
-
-            {/* DERECHA */}
-            <div className="flex-1 text-center md:text-left">
-              <div className="mb-4 md:mb-6">
-                <h2 className="font-sansita font-bold text-2xl md:text-4xl text-negro leading-[1.1]">
-                  Ayudanos y se parte de nuestra <span className="text-bordo">comunidad</span> 
-                </h2>
-              </div>
-
-              {/* Contenedor de párrafo y botón */}
-              <div className="flex flex-col md:flex-row items-center md:items-start gap-6 md:gap-8">
-                <p className="font-montserrat font-medium text-negro/60 text-xs md:text-base max-w-sm md:max-w-md leading-relaxed">
-                  Sumate y con un año de suscripción te regalamos un libro para leer juntas en el verano.
-                </p>
-
-                {/* BOTÓN */}
-                <Link 
-                  href="/comunidad" 
-                  onMouseEnter={() => setIsHovered(true)}
-                  onMouseLeave={() => setIsHovered(false)}
-                  className="group relative inline-flex items-center gap-3 bg-negro text-blanco px-6 py-3 md:px-8 md:py-3.5 font-bold uppercase text-[9px] md:text-[10px] tracking-[0.15em] md:tracking-[0.2em] transition-all 
-                              shadow-[4px_4px_0px_#A52502] 
-                              hover:shadow-none hover:translate-x-[4px] hover:translate-y-[4px] shrink-0"
-                >
-                  Sumate ahora
-                  <span className="group-hover:translate-x-1 transition-transform duration-300">→</span>
-                </Link>
-              </div>
-            </div>
+              Sumate ahora
+              <span className="group-hover:translate-x-1 transition-transform duration-300">
+                →
+              </span>
+            </Link>
 
           </div>
+
         </div>
       </section>
+
 
 
       {/* --- SECCIÓN: ARCHIVO DE NOTAS --- */}
