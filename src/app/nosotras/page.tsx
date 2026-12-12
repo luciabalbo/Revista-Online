@@ -279,6 +279,38 @@ export default function NosotrasPage() {
             </div>
           </div>
 
+          {/* 7. Emilia*/}
+          <div className="flex items-center gap-6 group">
+            <div className="relative w-24 h-24 md:w-32 md:h-32 flex-shrink-0">
+              <div className="absolute inset-0 bg-[#FB9160] rounded-full translate-x-1 translate-y-1 group-hover:translate-x-0 group-hover:translate-y-0 transition-transform"></div>
+              <img 
+                src="/nosotras/emi.jpg"
+                alt="Emilia Hernández"
+                className="relative w-full h-full object-cover rounded-full border-2 border-black grayscale hover:grayscale-0 transition-all duration-500"
+              />
+            </div>
+            <div className="flex flex-col">
+              <span className="text-[#FB9160] font-mono text-[10px] uppercase tracking-widest font-black mb-1">Redacción</span>
+              <h3 className="font-sansita text-2xl md:text-3xl font-bold leading-tight">Emilia <br></br>Hernández</h3>
+            </div>
+          </div>
+
+          {/* 7. Justina*/}
+          <div className="flex items-center gap-6 group">
+            <div className="relative w-24 h-24 md:w-32 md:h-32 flex-shrink-0">
+              <div className="absolute inset-0 bg-[#FB9160] rounded-full translate-x-1 translate-y-1 group-hover:translate-x-0 group-hover:translate-y-0 transition-transform"></div>
+              <img 
+                src="/nosotras/justi.jpg"
+                alt="Justina Hernández"
+                className="relative w-full h-full object-cover rounded-full border-2 border-black grayscale hover:grayscale-0 transition-all duration-500"
+              />
+            </div>
+            <div className="flex flex-col">
+              <span className="text-[#FB9160] font-mono text-[10px] uppercase tracking-widest font-black mb-1">Redacción</span>
+              <h3 className="font-sansita text-2xl md:text-3xl font-bold leading-tight">Justina <br></br>Hernández</h3>
+            </div>
+          </div>
+
         </div>
       </section>
 
